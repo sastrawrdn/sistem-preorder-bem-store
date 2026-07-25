@@ -1,0 +1,33 @@
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#F7FAFC;
+
+}
+
+.navbar-brand{
+
+    font-size:24px;
+
+}
+
+.btn-info{
+
+    background:#2FAAEE;
+
+    border:none;
+
+}
+
+.btn-info:hover{
+
+    background:#1898D9;
+
+}
+
+h1{
+
+    color:#1F2937;
+
+}
